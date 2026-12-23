@@ -1,4 +1,4 @@
-# Controlus Render Intelligence v1.1
+# Controlus Render Intelligence v1.1.1
 
 Skill experimental da Controlus Sistemas Inteligentes para visualização arquitetônica com IA, priorizando fidelidade ao projeto e controle de custos.
 
@@ -9,7 +9,7 @@ Skill experimental da Controlus Sistemas Inteligentes para visualização arquit
 - Geometry Guard: identifica elementos que devem permanecer fixos e revisa divergências.
 - Comparação visual e métricas heurísticas offline, quando o enquadramento é equivalente.
 - Geração nativa de imagens na conta do arquiteto, sem APIs pagas por padrão.
-- Assinatura visual discreta Controlus Render Intelligence no rodapé; pode ser omitida a pedido. Não há cobrança ou verificação de assinatura nesta versão.
+- Assinatura visual discreta **Controlus Render** no rodapé; pode ser omitida a pedido. Não há cobrança ou verificação de assinatura nesta versão.
 
 ## Comece aqui
 

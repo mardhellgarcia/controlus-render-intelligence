@@ -3,7 +3,7 @@ name: controlus-render-intelligence
 description: "Renderização e visualização arquitetônica Controlus: transformar croquis, plantas, capturas de SketchUp/BIM e fotografias em renders interiores/exteriores, editar materiais, iluminação e mobiliário, preservar geometria, comparar versões e estimar custos. Use em pedidos de Render AI, archviz, Geometry Guard, plantas humanizadas, validação visual ou testes gratuitos de motores de imagem."
 ---
 
-# Controlus Render Intelligence — v1.1
+# Controlus Render Intelligence — v1.1.1
 
 Operar em português por padrão. Tratar toda imagem como visualização conceitual, não como projeto executivo, BIM ou prova de medidas.
 
@@ -18,7 +18,7 @@ Operar em português por padrão. Tratar toda imagem como visualização conceit
 
 ## Assinatura visual padrão
 
-- Assinar toda imagem arquitetônica final gerada pela skill com a inscrição exata **Controlus Render Intelligence**, pequena, discreta e legível no rodapé direito.
+- Assinar toda imagem arquitetônica final gerada pela skill com a inscrição exata **Controlus Render**, pequena, discreta, em cinza neutro e legível no rodapé direito.
 - Aplicar somente após a revisão geométrica, sem alterar o projeto, cotas, materiais ou iluminação. Preservar o arquivo original e o resultado sem marca em separado quando possível. Usar `scripts/watermark.py original.png resultado_assinado.png` para pós-processamento local se houver acesso ao raster e Pillow. O script acrescenta um rodapé estreito, sem recortar ou modificar a área da imagem; usar `--placement overlay` somente quando for preciso preservar as dimensões totais e houver espaço inferior direito livre de elementos.
 - Se não houver ferramenta de pós-processamento local, pedir a inscrição pequena diretamente na geração/edição nativa, somente em uma área livre; revisar a grafia e a posição. Se a marca não puder ser aplicada sem alterar o projeto, entregar o resultado verificável e informar a limitação, sem fingir que foi aplicada. Não gerar uma nova imagem inteira apenas para a marca quando for possível compor texto localmente.
 - Respeitar pedido explícito para remover/omitir a marca; não exigir assinatura nesta versão pública. O plano futuro sem marca depende de validação em plataforma própria, ainda não implementada. Não consultar serviços externos nem enviar imagens para validar assinaturas.

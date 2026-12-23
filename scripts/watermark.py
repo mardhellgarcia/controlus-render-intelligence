@@ -4,7 +4,7 @@ import argparse
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
-TEXT = "Controlus Render Intelligence"
+TEXT = "Controlus Render"
 
 def font_at(size):
     for name in ("DejaVuSans.ttf", "LiberationSans-Regular.ttf", "Arial.ttf"):

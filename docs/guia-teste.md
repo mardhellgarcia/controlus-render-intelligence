@@ -1,4 +1,4 @@
-# Guia para arquitetos — teste v1.1
+# Guia para arquitetos — teste v1.1.1
 
 ## Preparação
 
@@ -8,7 +8,7 @@ Utilize o ZIP do repositório e importe a skill em um assistente que ofereça es
 
 Anexe assets/fixtures/01-facade.png ou uma imagem de projeto cuja utilização você esteja autorizado a fazer. Envie:
 
-> Utilize a Controlus Render Intelligence v1.1 em modo gratuito e fidelidade estrita. Analise a referência, registre os elementos geométricos que não podem mudar, gere uma visualização realista, preserve câmera, volumetria, posição e quantidade das aberturas. Compare o resultado com a imagem original, identifique divergências e informe tentativas, limites e custo adicional. Não use APIs pagas. Aplique a inscrição Controlus Render Intelligence discretamente no rodapé sem alterar os elementos arquitetônicos.
+> Utilize a Controlus Render Intelligence v1.1.1 em modo gratuito e fidelidade estrita. Analise a referência, registre os elementos geométricos que não podem mudar, gere uma visualização realista, preserve câmera, volumetria, posição e quantidade das aberturas. Compare o resultado com a imagem original, identifique divergências e informe tentativas, limites e custo adicional. Não use APIs pagas. Aplique a inscrição Controlus Render discretamente no rodapé sem alterar os elementos arquitetônicos.
 
 Experimente também a planta 04-floorplan.png. Solicite humanização em vista superior, sem deslocar paredes, portas ou janelas. Não invente cotas.
 
