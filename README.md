@@ -1,4 +1,4 @@
-# Controlus Render Intelligence v1.0
+# Controlus Render Intelligence v1.1
 
 Skill experimental da Controlus Sistemas Inteligentes para visualização arquitetônica com IA, priorizando fidelidade ao projeto e controle de custos.
 
@@ -8,7 +8,8 @@ Skill experimental da Controlus Sistemas Inteligentes para visualização arquit
 - Humanização de plantas, estudos de materiais, fachadas e interiores.
 - Geometry Guard: identifica elementos que devem permanecer fixos e revisa divergências.
 - Comparação visual e métricas heurísticas offline, quando o enquadramento é equivalente.
-- Geração nativa de imagens quando disponível na conta, sem APIs pagas por padrão.
+- Geração nativa de imagens na conta do arquiteto, sem APIs pagas por padrão.
+- Assinatura visual discreta Controlus Render Intelligence no rodapé; pode ser omitida a pedido. Não há cobrança ou verificação de assinatura nesta versão.
 
 ## Comece aqui
 
@@ -40,7 +41,7 @@ python -m pip install Pillow numpy
 python scripts/self_test.py
 ```
 
-Sete testes offline aprovados na publicação. Nenhuma chamada de rede durante a bancada. A comparação não comprova medidas, compatibilidade BIM ou conformidade com normas.
+Dez testes offline aprovados na publicação. Nenhuma chamada de rede durante a bancada. A comparação não comprova medidas, compatibilidade BIM ou conformidade com normas.
 
 ## Feedback
 
