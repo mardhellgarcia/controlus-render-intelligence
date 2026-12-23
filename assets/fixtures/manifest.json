@@ -1,0 +1,45 @@
+{
+  "origin": "Desenhos sintéticos originais gerados por script; nenhum dado real, escala não executiva, não são renders IA",
+  "cases": [
+    {
+      "id": "01-facade",
+      "file": "01-facade.png",
+      "task": "Render exterior, manter todos os vãos",
+      "synthetic": true,
+      "landmarks": "01-facade.landmarks.json"
+    },
+    {
+      "id": "02-sketch",
+      "file": "02-sketch.png",
+      "task": "Croqui para render, manter composição",
+      "synthetic": true,
+      "landmarks": "02-sketch.landmarks.json"
+    },
+    {
+      "id": "03-interior",
+      "file": "03-interior.png",
+      "task": "Render interior, preservar parede, janela, porta e câmera",
+      "synthetic": true
+    },
+    {
+      "id": "04-floorplan",
+      "file": "04-floorplan.png",
+      "task": "Humanizar planta 2D sem mover paredes",
+      "synthetic": true
+    },
+    {
+      "id": "05-material-control",
+      "file": "05-material-control.png",
+      "task": "Controle esquemático, geometria igual",
+      "synthetic": true,
+      "landmarks": "05-material-control.landmarks.json"
+    },
+    {
+      "id": "06-drift-control",
+      "file": "06-drift-control.png",
+      "task": "Controle negativo: janela esquerda deslocada",
+      "synthetic": true,
+      "landmarks": "06-drift-control.landmarks.json"
+    }
+  ]
+}

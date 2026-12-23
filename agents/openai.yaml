@@ -1,0 +1,14 @@
+interface:
+  display_name: Controlus Render Intelligence
+  short_description: Renders arquitetônicos com controle de fidelidade
+  default_prompt: Use $controlus-render-intelligence para renderizar meu projeto em
+    modo gratuito, preservando sua estrutura.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
